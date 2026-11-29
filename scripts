@@ -5,3 +5,5 @@ control_frecuencia.py
 funciones_control.py
 
 consulta_sdm630.py
+
+validar_frecuencia.py
