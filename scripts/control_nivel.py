@@ -4,7 +4,7 @@ Tarea 2 - Control automático de nivel.
 Sensor de nivel VEGAPULS 31.
 """
 
-
+ 
 ALTURA_INICIAL = 10.0
 ALTURA_MIN = 0.0
 ALTURA_MAX = 20.0 
