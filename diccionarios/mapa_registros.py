@@ -1,5 +1,5 @@
 
-"""
+""" 
 Mapa de registros del medidor Eastron SDM630.
 Comunicación RS485 mediante protocolo Modbus RTU.
 """
