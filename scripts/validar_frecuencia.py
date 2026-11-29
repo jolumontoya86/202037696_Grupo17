@@ -3,7 +3,7 @@
 Tarea 4 - Validación de frecuencia de red.
 Aplicación para supervisión de un inversor solar.
 """
-
+ 
 
 FRECUENCIA_MIN = 59.5
 FRECUENCIA_MAX = 60.5
