@@ -1,7 +1,7 @@
 
 """
 Tarea 3 - Consulta del mapa de registros SDM630.
-Comunicación RS485 / Modbus RTU.
+Comunicación RS485 / Modbus RTU. 
 """
 
 from diccionarios.mapa_registros import (
