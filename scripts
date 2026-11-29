@@ -1,5 +1,5 @@
 control_nivel.py
 
-control_frecuencia.py
+consulta_sdm630.py
 
-funciones_control.py
+validar_frecuencia.py
